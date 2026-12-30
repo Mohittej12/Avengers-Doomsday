@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { signals } from "@/lib/signals";
 import { useRaf } from "@/lib/useRaf";
 import styles from "./reel.module.css";
+import { asset } from "@/lib/asset";
 
 /**
  * Section 4 — the Horizontal Cinematic Timeline.
@@ -153,8 +154,8 @@ export default function HorizontalReel() {
                       videoRefs.current[i] = el;
                     }}
                     className={styles.video}
-                    src={`/videos/char-${s.slug}.mp4`}
-                    poster={`/videos/char-${s.slug}-poster.jpg`}
+                    src={asset(`/videos/char-${s.slug}.mp4`)}
+                    poster={asset(`/videos/char-${s.slug}-poster.jpg`)}
                     muted
                     loop
                     playsInline

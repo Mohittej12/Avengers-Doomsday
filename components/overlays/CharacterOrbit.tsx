@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { signals } from "@/lib/signals";
 import { useRaf } from "@/lib/useRaf";
 import styles from "./orbit.module.css";
+import { asset } from "@/lib/asset";
 
 /**
  * Section 2 — the six character cards.
@@ -153,8 +154,8 @@ export default function CharacterOrbit() {
               videoRefs.current[i] = el;
             }}
             className={styles.video}
-            src={`/videos/char-${c.slug}.mp4`}
-            poster={`/videos/char-${c.slug}-poster.jpg`}
+            src={asset(`/videos/char-${c.slug}.mp4`)}
+            poster={asset(`/videos/char-${c.slug}-poster.jpg`)}
             muted
             loop
             playsInline
